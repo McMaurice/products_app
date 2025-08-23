@@ -11,7 +11,7 @@ class ProductListService {
   final StreamController<List<ProductModel>> _productListController =
       StreamController<List<ProductModel>>.broadcast();
   Sink<List<ProductModel>> get _addProductsList => _productListController.sink;
-  Stream<List<ProductModel>> get productListStream =>
+  Stream<List<ProductModel>> get getProductsList =>
       _productListController.stream;
 
   ProductListService() {
